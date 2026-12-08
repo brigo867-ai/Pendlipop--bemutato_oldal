@@ -2,14 +2,87 @@
 // {id:"roka", name:{hu:"Róka",en:"Fox"}, images:["images/roka-1.jpg","images/roka-2.jpg"]}
 // Példa videóra: {id:"v1", title:{hu:"Kicsi szívem"}, yt:"YOUTUBE_AZONOSITO"}
 const D={
- "plushes": [],
+ "plushes": [
+  {
+   "id": "p1",
+   "name": {
+    "hu": "Nagy Fekete Sárkány",
+    "en": "Big Black Dragon",
+    "pl": "Duży Czarny Smok"
+   },
+   "images": [
+    "images/plush-1.jpg",
+    "images/plush-2.jpg"
+   ]
+  },
+  {
+   "id": "p2",
+   "name": {
+    "hu": "TuliPárna",
+    "en": "Tulip Pillow",
+    "pl": "Poduszka Tulipan"
+   },
+   "images": [
+    "images/tulipana.jpg"
+   ]
+  },
+  {
+   "id": "flame",
+   "name": {
+    "hu": "Flame a Kis Sárkány",
+    "en": "Flame the Little Dragon",
+    "pl": "Mały smok Flame"
+   },
+   "images": [
+    "images/flame-1.jpg",
+    "images/flame-2.jpg"
+   ]
+  },
+  {
+   "id": "forest",
+   "name": {
+    "hu": "Forest a Kis Sárkány",
+    "en": "Forest the Little Dragon",
+    "pl": "Mały smok Forest"
+   },
+   "images": [
+    "images/forest-1.jpg",
+    "images/forest-2.jpg"
+   ]
+  },
+  {
+   "id": "gesztenye",
+   "name": {
+    "hu": "Gesztenye a Kis Sárkány",
+    "en": "Gesztenye the Little Dragon",
+    "pl": "Mały smok Gesztenye"
+   },
+   "images": [
+    "images/gesztenye-1.jpg",
+    "images/gesztenye-2.jpg"
+   ]
+  },
+  {
+   "id": "p3",
+   "name": {
+    "hu": "Kicsi szívem",
+    "en": "My Little Heart",
+    "pl": "Małe serduszko"
+   },
+   "images": [
+    "images/heart.jpg"
+   ],
+   "home": false
+  }
+ ],
  "videos": [],
  "patterns": [
   {
    "id": "kicsi-szivem",
    "title": {
     "hu": "Kicsi szívem",
-    "en": "My Little Heart"
+    "en": "My Little Heart",
+    "pl": "Małe serduszko"
    },
    "image": "images/heart.jpg",
    "parts": [
@@ -23,23 +96,23 @@ const D={
       {
        "hu": "1. sor: varázsgyűrű, 8 rövidpálca (8)",
        "en": "Round 1: MR 8 (8)",
-       "pl": "Rząd 1: kółko magiczne, 8 ps (8)"
+       "pl": "Rząd 1: magiczny krąg, 8 oczek ścisłych (8)"
       },
       {
        "hu": "2. sor: (1 rövidpálca, szaporítás) x 4 (12)",
        "en": "Round 2: (1 sc, INC) x 4 (12)",
-       "pl": "Rząd 2: (1 ps, zw) x 4 (12)"
+       "pl": "Rząd 2: (1 oczko ścisłe, zwiększenie) x 4 (12)"
       },
       {
        "hu": "3. sor: (2 rövidpálca, szaporítás) x 4 (16)",
        "en": "Round 3: (2 sc, INC) x 4 (16)",
-       "pl": "Rząd 3: (2 ps, zw) x 4 (16)"
+       "pl": "Rząd 3: (2 oczka ścisłe, zwiększenie) x 4 (16)"
       }
      ],
      "note": {
       "hu": "Vágd el a fonalat.",
       "en": "Cut the yarn.",
-      "pl": "Odetnij nitkę."
+      "pl": "Odetnij włóczkę."
      }
     },
     {
@@ -52,23 +125,23 @@ const D={
       {
        "hu": "1. sor: varázsgyűrű, 8 rövidpálca (8)",
        "en": "Round 1: MR 8 (8)",
-       "pl": "Rząd 1: kółko magiczne, 8 ps (8)"
+       "pl": "Rząd 1: magiczny krąg, 8 oczek ścisłych (8)"
       },
       {
        "hu": "2. sor: (1 rövidpálca, szaporítás) x 4 (12)",
        "en": "Round 2: (1 sc, INC) x 4 (12)",
-       "pl": "Rząd 2: (1 ps, zw) x 4 (12)"
+       "pl": "Rząd 2: (1 oczko ścisłe, zwiększenie) x 4 (12)"
       },
       {
        "hu": "3. sor: (2 rövidpálca, szaporítás) x 4 (16)",
        "en": "Round 3: (2 sc, INC) x 4 (16)",
-       "pl": "Rząd 3: (2 ps, zw) x 4 (16)"
+       "pl": "Rząd 3: (2 oczka ścisłe, zwiększenie) x 4 (16)"
       }
      ],
      "note": {
       "hu": "Ne vágd el a fonalat!",
       "en": "Don't cut the yarn!",
-      "pl": "Nie odcinaj nitki!"
+      "pl": "Nie odcinaj włóczki!"
      }
     },
     {
@@ -81,47 +154,47 @@ const D={
       {
        "hu": "4. sor: 30 rövidpálca (30)",
        "en": "Round 4: 30 sc (30)",
-       "pl": "Rząd 4: 30 ps (30)"
+       "pl": "Rząd 4: 30 oczek ścisłych (30)"
       },
       {
        "hu": "5. sor: 30 rövidpálca (30)",
        "en": "Round 5: 30 sc (30)",
-       "pl": "Rząd 5: 30 ps (30)"
+       "pl": "Rząd 5: 30 oczek ścisłych (30)"
       },
       {
        "hu": "6. sor: (3 rövidpálca, fogyasztás) x 6 (24)",
        "en": "Round 6: (3 sc, DEC) x 6 (24)",
-       "pl": "Rząd 6: (3 ps, zm) x 6 (24)"
+       "pl": "Rząd 6: (3 oczka ścisłe, zmniejszenie) x 6 (24)"
       },
       {
        "hu": "7. sor: 24 rövidpálca (24)",
        "en": "Round 7: 24 sc (24)",
-       "pl": "Rząd 7: 24 ps (24)"
+       "pl": "Rząd 7: 24 oczka ścisłe (24)"
       },
       {
        "hu": "8. sor: (2 rövidpálca, fogyasztás) x 6 (18)",
        "en": "Round 8: (2 sc, DEC) x 6 (18)",
-       "pl": "Rząd 8: (2 ps, zm) x 6 (18)"
+       "pl": "Rząd 8: (2 oczka ścisłe, zmniejszenie) x 6 (18)"
       },
       {
        "hu": "9. sor: 18 rövidpálca (18)",
        "en": "Round 9: 18 sc (18)",
-       "pl": "Rząd 9: 18 ps (18)"
+       "pl": "Rząd 9: 18 oczek ścisłych (18)"
       },
       {
        "hu": "10. sor: (1 rövidpálca, fogyasztás) x 6 (12)",
        "en": "Round 10: (1 sc, DEC) x 6 (12)",
-       "pl": "Rząd 10: (1 ps, zm) x 6 (12)"
+       "pl": "Rząd 10: (1 oczko ścisłe, zmniejszenie) x 6 (12)"
       },
       {
        "hu": "11. sor: 12 rövidpálca (12)",
        "en": "Round 11: 12 sc (12)",
-       "pl": "Rząd 11: 12 ps (12)"
+       "pl": "Rząd 11: 12 oczek ścisłych (12)"
       },
       {
        "hu": "12. sor: 6 fogyasztás (6)",
        "en": "Round 12: DEC x 6 (6)",
-       "pl": "Rząd 12: zm x 6 (6)"
+       "pl": "Rząd 12: 6 zmniejszeń (6)"
       }
      ]
     }
