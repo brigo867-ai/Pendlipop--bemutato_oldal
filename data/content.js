@@ -12,7 +12,9 @@ const D={
    },
    "images": [
     "images/plush-1.jpg",
-    "images/plush-2.jpg"
+    "images/plush-2.jpg",
+    "images/plush-3.jpg",
+    "images/plush-4.jpg"
    ]
   },
   {
@@ -23,7 +25,9 @@ const D={
     "pl": "Poduszka Tulipan"
    },
    "images": [
-    "images/tulipana.jpg"
+    "images/tulipana-2.jpg",
+    "images/tulipana.jpg",
+    "images/tulipana-3.jpg"
    ]
   },
   {
@@ -60,6 +64,149 @@ const D={
    "images": [
     "images/gesztenye-1.jpg",
     "images/gesztenye-2.jpg"
+   ]
+  },
+  {
+   "id": "tintahal",
+   "name": {
+    "hu": "Tintahal",
+    "en": "Squid",
+    "pl": "Kalmar"
+   },
+   "images": [
+    "images/tintahal-2.jpg",
+    "images/tintahal-1.jpg",
+    "images/tintahal-3.jpg",
+    "images/tintahal-4.jpg"
+   ]
+  },
+  {
+   "id": "dundi-dongo",
+   "name": {
+    "hu": "Dundi Dongó",
+    "en": "Chubby Bumblebee",
+    "pl": "Pulchny trzmiel"
+   },
+   "images": [
+    "images/dundi-dongo-3.jpg",
+    "images/dundi-dongo-1.jpg",
+    "images/dundi-dongo-2.jpg",
+    "images/dundi-dongo-4.jpg"
+   ]
+  },
+  {
+   "id": "meduza",
+   "name": {
+    "hu": "Medúza",
+    "en": "Jellyfish",
+    "pl": "Meduza"
+   },
+   "images": [
+    "images/meduza-4.jpg",
+    "images/meduza-2.jpg",
+    "images/meduza-1.jpg",
+    "images/meduza-3.jpg",
+    "images/meduza-5.jpg"
+   ]
+  },
+  {
+   "id": "mr-crab",
+   "name": {
+    "hu": "Mr. Crab",
+    "en": "Mr. Crab",
+    "pl": "Pan Krab"
+   },
+   "images": [
+    "images/mr-crab-1.jpg",
+    "images/mr-crab-2.jpg"
+   ]
+  },
+  {
+   "id": "zsiraf",
+   "name": {
+    "hu": "Zsiráf",
+    "en": "Giraffe",
+    "pl": "Żyrafa"
+   },
+   "images": [
+    "images/zsiraf-1.jpg",
+    "images/zsiraf-2.jpg",
+    "images/zsiraf-3.jpg",
+    "images/zsiraf-4.jpg"
+   ]
+  },
+  {
+   "id": "bozsi",
+   "name": {
+    "hu": "Bozsi",
+    "en": "Bozsi",
+    "pl": "Bozsi"
+   },
+   "images": [
+    "images/bozsi-1.jpg"
+   ]
+  },
+  {
+   "id": "candy-tiramisu",
+   "name": {
+    "hu": "Candy & Tiramisu",
+    "en": "Candy & Tiramisu",
+    "pl": "Candy & Tiramisu"
+   },
+   "images": [
+    "images/candy-tiramisu-1.jpg"
+   ]
+  },
+  {
+   "id": "arctamado",
+   "name": {
+    "hu": "Arctámadó",
+    "en": "Facehugger",
+    "pl": "Facehugger"
+   },
+   "images": [
+    "images/arctamado-2.jpg",
+    "images/arctamado-1.jpg",
+    "images/arctamado-3.jpg"
+   ]
+  },
+  {
+   "id": "freddy",
+   "name": {
+    "hu": "Freddy a Kis Sárkány",
+    "en": "Freddy the Little Dragon",
+    "pl": "Mały smok Freddy"
+   },
+   "images": [
+    "images/freddy-1.jpg",
+    "images/freddy-2.jpg",
+    "images/freddy-3.jpg"
+   ]
+  },
+  {
+   "id": "csikohal",
+   "name": {
+    "hu": "Csikóhal",
+    "en": "Seahorse",
+    "pl": "Konik morski"
+   },
+   "images": [
+    "images/csikohal-3.jpg",
+    "images/csikohal-1.jpg",
+    "images/csikohal-2.jpg"
+   ]
+  },
+  {
+   "id": "telapo",
+   "name": {
+    "hu": "Télapó Kapibara",
+    "en": "Santa Capybara",
+    "pl": "Kapibara Mikołaj"
+   },
+   "images": [
+    "images/telapo-1.jpg",
+    "images/telapo-2.jpg",
+    "images/telapo-3.jpg"
    ]
   },
   {

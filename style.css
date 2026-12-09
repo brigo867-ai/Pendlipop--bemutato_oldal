@@ -41,3 +41,7 @@ h4{margin:10px 0 4px;color:#7a5238}.note{font-style:italic;margin:2px 0 6px 14px
 #minta{grid-column:auto;position:relative;min-height:640px}
 #minta .in{position:absolute;left:28px;right:28px;top:90px;bottom:28px;overflow:auto;margin:0}
 .pcols{columns:1;column-width:auto}
+
+.intro .ids{display:flex;align-items:center;gap:14px}
+.intro img.pendli{border-radius:50%;object-fit:cover;width:104px;height:104px;border:3px solid #fff;box-shadow:0 4px 12px rgba(91,70,54,.2)}
+.intro .ids{width:100%;justify-content:center;gap:22px}
