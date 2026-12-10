@@ -807,9 +807,9 @@ const D={
       }
      ],
      "note": {
-      "hu": "Ne vágd el a fonalat! Tömd ki. Horgold össze a hasával.",
-      "en": "Don't cut the yarn! Stuff it. Crochet it together with the belly.",
-      "pl": "Nie odcinaj włóczki! Wypchaj. Połącz szydełkiem z brzuchem."
+      "hu": "Ne vágd el a fonalat! Tömd ki. Kötözd fel a csápokat a hasra. Horgold össze a hasával.",
+      "en": "Don't cut the yarn! Stuff it. Sew the tentacles onto the belly. Crochet it together with the belly.",
+      "pl": "Nie odcinaj włóczki! Wypchaj. Przyszyj macki do brzucha. Połącz szydełkiem z brzuchem."
      }
     },
     {
