@@ -737,8 +737,7 @@ const D={
        "en": "Round 3: (1 sc, inc) x 8 (24)",
        "pl": "Rząd 3: (1 oczko ścisłe, zwiększenie) x 8 (24)"
       }
-     ]
-    },
+     ],
      "note": {
       "hu": "Kötözd fel a csápokat a hasra",
       "en": "Sew the tentacles onto the belly",
