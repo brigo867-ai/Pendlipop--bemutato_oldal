@@ -663,6 +663,170 @@ const D={
      ]
     }
    ]
+  },
+  {
+   "id": "medusza",
+   "title": {
+    "hu": "Pöpi medúzája",
+    "en": "Pöpi's Jellyfish",
+    "pl": "Meduza Pöpi"
+   },
+   "image": "images/meduza-2.jpg",
+   "parts": [
+    {
+     "title": {
+      "hu": "Csáp ×2",
+      "en": "Tentacle ×2",
+      "pl": "Macka ×2"
+     },
+     "rows": [
+      {
+       "hu": "41 lsz, fordul, 80 rp – minden szembe szap (80)",
+       "en": "41 ch, turn, 80 sc – inc in every st (80)",
+       "pl": "41 oczek łańcuszka, obróć, 80 oczek ścisłych – zwiększenie w każde oczko (80)"
+      }
+     ]
+    },
+    {
+     "title": {
+      "hu": "Csáp ×2",
+      "en": "Tentacle ×2",
+      "pl": "Macka ×2"
+     },
+     "rows": [
+      {
+       "hu": "36 lsz, fordul, 70 rp – minden szembe szap (70)",
+       "en": "36 ch, turn, 70 sc – inc in every st (70)",
+       "pl": "36 oczek łańcuszka, obróć, 70 oczek ścisłych – zwiększenie w każde oczko (70)"
+      }
+     ]
+    },
+    {
+     "title": {
+      "hu": "Csáp ×4",
+      "en": "Tentacle ×4",
+      "pl": "Macka ×4"
+     },
+     "rows": [
+      {
+       "hu": "36 lsz, fordul, 35 rp (35)",
+       "en": "36 ch, turn, 35 sc (35)",
+       "pl": "36 oczek łańcuszka, obróć, 35 oczek ścisłych (35)"
+      }
+     ]
+    },
+    {
+     "title": {
+      "hu": "Has",
+      "en": "Belly",
+      "pl": "Brzuch"
+     },
+     "rows": [
+      {
+       "hu": "1. sor: vk, 8 rp (8)",
+       "en": "Round 1: MR, 8 sc (8)",
+       "pl": "Rząd 1: magiczny krąg, 8 oczek ścisłych (8)"
+      },
+      {
+       "hu": "2. sor: szap x 8 (16)",
+       "en": "Round 2: inc x 8 (16)",
+       "pl": "Rząd 2: zwiększenie x 8 (16)"
+      },
+      {
+       "hu": "3. sor: (1 rp, szap) x 8 (24)",
+       "en": "Round 3: (1 sc, inc) x 8 (24)",
+       "pl": "Rząd 3: (1 oczko ścisłe, zwiększenie) x 8 (24)"
+      }
+     ]
+    },
+    {
+     "title": {
+      "hu": "Fej",
+      "en": "Head",
+      "pl": "Głowa"
+     },
+     "rows": [
+      {
+       "hu": "1. sor: vk, 8 rp (8)",
+       "en": "Round 1: MR, 8 sc (8)",
+       "pl": "Rząd 1: magiczny krąg, 8 oczek ścisłych (8)"
+      },
+      {
+       "hu": "2. sor: szap x 8 (16)",
+       "en": "Round 2: inc x 8 (16)",
+       "pl": "Rząd 2: zwiększenie x 8 (16)"
+      },
+      {
+       "hu": "3. sor: (1 rp, szap) x 8 (24)",
+       "en": "Round 3: (1 sc, inc) x 8 (24)",
+       "pl": "Rząd 3: (1 oczko ścisłe, zwiększenie) x 8 (24)"
+      },
+      {
+       "hu": "4. sor: (3 rp, szap) x 6 (30)",
+       "en": "Round 4: (3 sc, inc) x 6 (30)",
+       "pl": "Rząd 4: (3 oczka ścisłe, zwiększenie) x 6 (30)"
+      },
+      {
+       "hu": "5. sor: (4 rp, szap) x 6 (36)",
+       "en": "Round 5: (4 sc, inc) x 6 (36)",
+       "pl": "Rząd 5: (4 oczka ścisłe, zwiększenie) x 6 (36)"
+      },
+      {
+       "hu": "6. sor: (5 rp, szap) x 6 (42)",
+       "en": "Round 6: (5 sc, inc) x 6 (42)",
+       "pl": "Rząd 6: (5 oczek ścisłych, zwiększenie) x 6 (42)"
+      },
+      {
+       "hu": "7.–10. sor: 42 rp (42) – 4 sor",
+       "en": "Rounds 7–10: 42 sc (42) – 4 rounds",
+       "pl": "Rzędy 7–10: 42 oczka ścisłe (42) – 4 rzędy"
+      }
+     ],
+     "note": {
+      "hu": "Szemek.",
+      "en": "Eyes.",
+      "pl": "Oczka."
+     }
+    },
+    {
+     "rows": [
+      {
+       "hu": "11. sor: (5 rp, fogy) x 6 (36)",
+       "en": "Round 11: (5 sc, dec) x 6 (36)",
+       "pl": "Rząd 11: (5 oczek ścisłych, zmniejszenie) x 6 (36)"
+      },
+      {
+       "hu": "12. sor: (4 rp, fogy) x 6 (30)",
+       "en": "Round 12: (4 sc, dec) x 6 (30)",
+       "pl": "Rząd 12: (4 oczka ścisłe, zmniejszenie) x 6 (30)"
+      },
+      {
+       "hu": "13. sor: (3 rp, fogy) x 6 (24)",
+       "en": "Round 13: (3 sc, dec) x 6 (24)",
+       "pl": "Rząd 13: (3 oczka ścisłe, zmniejszenie) x 6 (24)"
+      }
+     ],
+     "note": {
+      "hu": "Ne vágd el a fonalat! Tömd ki. Horgold össze a hasával.",
+      "en": "Don't cut the yarn! Stuff it. Crochet it together with the belly.",
+      "pl": "Nie odcinaj włóczki! Wypchaj. Połącz szydełkiem z brzuchem."
+     }
+    },
+    {
+     "rows": [
+      {
+       "hu": "14. sor: (1 fp, 3 erp a következő szembe) x 12 (24)",
+       "en": "Round 14: (1 hdc, 3 dc in the next st) x 12 (24)",
+       "pl": "Rząd 14: (1 półsłupek, 3 słupki w następne oczko) x 12 (24)"
+      }
+     ],
+     "note": {
+      "hu": "Összesen: 671 szem.",
+      "en": "Total: 671 stitches.",
+      "pl": "Razem: 671 oczek."
+     }
+    }
+   ]
   }
  ],
  "guide": [
