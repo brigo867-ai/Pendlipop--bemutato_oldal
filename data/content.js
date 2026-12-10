@@ -739,6 +739,11 @@ const D={
       }
      ]
     },
+     "note": {
+      "hu": "Kötözd fel a csápokat a hasra",
+      "en": "Sew the tentacles onto the belly",
+      "pl": "Przyszyj macki do brzucha"
+     },
     {
      "title": {
       "hu": "Fej",
